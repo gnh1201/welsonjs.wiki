@@ -2,7 +2,7 @@
 
 ## HTTP Request
 
-```
+```javascript
 var HTTP = require("lib/http");
 
 var credential = {
