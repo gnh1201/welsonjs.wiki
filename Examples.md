@@ -22,3 +22,14 @@ HTTP.create()
     })
 ;
 ```
+
+```
+HTTP.create()
+    .setContentType("application/x-www-form-urlencoded")
+    .setBearerAuth(token)
+    .setUseCache(false)
+    .get(apiUrl + "/get_items", function(res) {
+        alert(res.name);
+    })
+;
+```
