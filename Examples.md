@@ -30,7 +30,7 @@ HTTP.create()
     .setContentType("application/x-www-form-urlencoded")
     .setBearerAuth(token)
     .setUseCache(false)
-    .get(apiUrl + "myproject/items/mycollaction", function(res) {
+    .get(apiUrl + "myproject/items/mycollection", function(res) {
         alert(res.name);
     })
 ;
