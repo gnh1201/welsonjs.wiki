@@ -24,6 +24,8 @@ HTTP.create()
 ```
 
 ```
+var HTTP = require("lib/http");
+
 HTTP.create()
     .setContentType("application/x-www-form-urlencoded")
     .setBearerAuth(token)
