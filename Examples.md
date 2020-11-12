@@ -23,7 +23,7 @@ HTTP.create()
 ;
 ```
 
-```
+```javascript
 var HTTP = require("lib/http");
 
 HTTP.create()
