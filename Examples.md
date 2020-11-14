@@ -2,6 +2,7 @@
 
 * HTTP Request
 * WMI Query
+* XML Parse
 
 ## HTTP Request
 
@@ -47,6 +48,7 @@ HTTP.create()
 ### Get list of processes
 ```javascript
 var WMI = require("lib/wmi");
+
 var getProcesses = function() {
     return WMI.execQuery("Select * From Win32_Process").fetchAll();
 };
@@ -55,7 +57,18 @@ var getProcesses = function() {
 ### Test network ping
 ```javascript
 var WMI = require("lib/wmi");
+
 var ping = function(address) {
     return WMI.execQuery("Select * From Win32_PingStatus where address='" + address + "'").fetch().get("ResponseTime");
 };
+```
+
+## XML Parse
+```javascript
+var XML = require("lib/xml");
+
+var getAppName = function() {
+    return XML.load("config.xml").select("/Config/AppName").first().getText();
+}
+console.log(getAppName());
 ```
