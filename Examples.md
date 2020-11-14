@@ -69,6 +69,9 @@ console.log(ping("1.1.1.1"));
 ```
 
 ## XML Parse
+
+### Get value
+
 ```javascript
 var XML = require("lib/xml");
 
