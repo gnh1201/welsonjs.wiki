@@ -2,6 +2,8 @@
 
 ## HTTP Request
 
+### POST request with headers
+
 ```javascript
 var HTTP = require("lib/http");
 
@@ -23,6 +25,7 @@ HTTP.create()
 ;
 ```
 
+### GET request with headers
 ```javascript
 var HTTP = require("lib/http");
 
@@ -34,4 +37,22 @@ HTTP.create()
         alert(res.name);
     })
 ;
+```
+
+## WMI Query
+
+### Get list of processes
+```javascript
+var WMI = require("lib/wmi");
+var getProcesses = function() {
+    return WMI.execQuery("Select * From Win32_Process").fetchAll();
+};
+```
+
+### Network ping test
+```javascript
+var WMI = require("lib/wmi");
+var ping = function(address) {
+    return WMI.execQuery("Select * From Win32_PingStatus where address='" + address + "'").fetch().get("ResponseTime");
+};
 ```
