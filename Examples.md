@@ -1,5 +1,8 @@
 # Examples of WelsonJS
 
+* HTTP Request
+* WMI Query
+
 ## HTTP Request
 
 ### POST request with headers
