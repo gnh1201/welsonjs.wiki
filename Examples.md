@@ -23,7 +23,7 @@ HTTP.create()
         if ("error" in res) {
             console.error(res.error.message);
         } else if ("data" in res) {
-            console.log("ok");
+            console.log(res.name);
         }
     })
 ;
@@ -38,7 +38,11 @@ HTTP.create()
     .setBearerAuth(token)
     .setUseCache(false)
     .get(apiUrl + "myproject/items/mycollection", function(res) {
-        alert(res.name);
+        if ("error" in res) {
+            console.error(res.error.message);
+        } else if ("data" in res) {
+            console.log(res.name);
+        }
     })
 ;
 ```
@@ -61,6 +65,7 @@ var WMI = require("lib/wmi");
 var ping = function(address) {
     return WMI.execQuery("Select * From Win32_PingStatus where address='" + address + "'").fetch().get("ResponseTime");
 };
+console.log(ping("1.1.1.1"));
 ```
 
 ## XML Parse
