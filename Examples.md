@@ -52,7 +52,7 @@ var getProcesses = function() {
 };
 ```
 
-### Network ping test
+### Test network ping
 ```javascript
 var WMI = require("lib/wmi");
 var ping = function(address) {
