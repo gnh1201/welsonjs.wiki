@@ -1,4 +1,4 @@
-## Knowledge/JScript Enumerator
+## JScript Enumerator
 
 ### Convert MS/JScript Enumerator to JSObject
 
