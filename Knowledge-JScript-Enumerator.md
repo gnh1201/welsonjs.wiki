@@ -2,7 +2,7 @@
 
 ### Convert MS JScript Enumerator to the standard JS Object
 
-```
+```js
 // MS JScript Enumerator to Array
 if (!Enumerator.prototype.toArray) {
     Enumerator.prototype.toArray = function() {
