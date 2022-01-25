@@ -37,3 +37,10 @@ if (!Enumerator.prototype.toArray) {
     };
 }
 ```
+
+### References
+  * https://stackoverflow.com/questions/23513680/why-does-swbemservices-execquery-return-more-properties-than-requested
+  * https://social.technet.microsoft.com/Forums/systemcenter/en-US/2a0078db-2053-4e21-9262-62ffbc156862/enumerating-fields-returned-with-a-wmi-query?forum=configmgrgeneral
+  * http://www.java2s.com/Tutorial/JavaScript/0600__MS-JScript/Enumeratoritem.htm
+  * https://stackoverflow.com/questions/973016/jscript-enumerator-and-list-of-properties
+  * https://stackoverflow.com/questions/6346766/javascript-enumerator/6346909
