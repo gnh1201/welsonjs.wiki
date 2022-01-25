@@ -1,6 +1,6 @@
 ## Knowledge/JScript Enumerator
 
-### Convert MS JScript Enumerator to the standard JS Object
+### Convert MS/JScript Enumerator to JSObject
 
 ```js
 // MS JScript Enumerator to Array
