@@ -4,7 +4,7 @@ Welcome to the WelsonJS wiki!
 
 Many of the clients I have dealt with have demanded an environment that can be developed only with a "text editor" program without IDE.
 
-However, in a Windows development environment, IDEs such as Visual Studio were considered impossible because they were almost used as essential elements.
+However, in a Windows development environment, IDEs such as Visual Studio were considered impossible because they were almost used as essential tools.
 
 Inside Windows, there has been a full foundation for writing apps based on scripts for a long time, but it has been treated as Easter eggs.
 
