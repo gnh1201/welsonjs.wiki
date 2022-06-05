@@ -45,6 +45,8 @@ function main(args) {
 }
 
 exports.main = main;
-exprts.onShoutcut = onShoutcut;
+exports.onShoutcut = onShoutcut;
 exports._async_sub_01 = _async_sub_01;
 ```
+
+You can use the `_async_` prefix to create an asynchronous function.
