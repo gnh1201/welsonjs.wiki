@@ -16,7 +16,7 @@ I wish you all the best. Thank you.
 
 You can use full ES5 support and partial ES6 support on JavaScript engines built into Windows. This includes WebAssembly support using WAMR.
 
-You can use various Windows APIs such as JavaScript.
+And, You can use various Windows APIs such as JavaScript.
 
 ### Technical limitation
 
