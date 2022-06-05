@@ -26,5 +26,9 @@ We know about Chakracore, known as an improved version of JScript, but it cannot
 
 However, it will be included in future work because it is highly utilized for special purposes.
 
+### Security
+
+I have written the security policy in the `SECURITY.MD` file to reduce the misuse cases of this project. 
+
 ### Contact us
    * catswords@protonmail.com
