@@ -39,7 +39,7 @@ function _async_sub_01(args) {
 }
 
 function main(args) {
-    if (!AsyncFunction.bind(exports, args) {
+    if (!AsyncFunction.bind(exports, args)) {
         onShoutcut(args);
     }
 }
