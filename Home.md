@@ -14,7 +14,7 @@ I wish you all the best. Thank you.
 
 ### Technical benefit
 
-You can use full ES5 support and partial ES6 support on JavaScript engines built into Windows. This includes WebAssembly support using WAMR (WebAssembly Micro Runtime).
+You can use full ES5 support and partial ES6 support on JavaScript engines built into Windows. This includes WebAssembly support using WebAssembly runtimes (e.g. WAMR, Wasmtime, ...).
 
 And, You can use various Windows APIs such as JavaScript.
 
@@ -31,4 +31,4 @@ However, it will be included in future work because it is highly utilized for sp
 I have written the security policy in the `SECURITY.MD` file to reduce the misuse cases of this project. 
 
 ### Contact us
-   * catswords@protonmail.com
+   * abuse@catswords.net
