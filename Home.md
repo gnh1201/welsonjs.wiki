@@ -7,7 +7,7 @@ Within Windows, a robust foundation for scripting-based app development has exis
 
 Recently, I extracted this functionality and observed various attempts to develop a system app. Based on these observations, I initiated the WelsonJS project.
 
-The first entity to request a practical demonstration of this concept was a major industrial company in Korea. This company primarily engages in businesses related to power energy, including Programmable Logic Controller (PLC). They operate their own cloud computing center and manage a variety of Windows versions, ranging from Windows 2000 (server family) to Windows 10 (PC family). We successfully developed a metric collection agent, addressing version differences.
+The first entity to request a practical demonstration of this concept was a heavy industrial company in Republic of Korea. They operate their own cloud computing center and manage a variety of Windows versions, ranging from Windows 2000 (server family) to Windows 10 (PC family). We successfully developed a metric collection agent, addressing version differences.
 
 The WelsonJS project began with the experiential knowledge gained during this time. Subsequently, we continuously improved the project by incorporating requirements from virtual private network companies, compliance audit services, information security firms, asset valuation companies, live commerce enterprises, and others.
 
@@ -27,4 +27,5 @@ However, it will be included in future work because it is highly utilized for sp
 I have outlined the security policy in the `SECURITY.MD` file to minimize the misuse cases of this project.
 
 ### Contact us
-   * abuse@catswords.net
+* ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+* abuse@catswords.net
