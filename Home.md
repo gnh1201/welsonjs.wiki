@@ -27,5 +27,6 @@ However, it will be included in future work because it is highly utilized for sp
 I have outlined the security policy in the `SECURITY.MD` file to minimize the misuse cases of this project.
 
 ### Contact us
+* [Paid technical support on Fiverr](https://www.fiverr.com/s/G42xRd)
 * ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
 * abuse@catswords.net
