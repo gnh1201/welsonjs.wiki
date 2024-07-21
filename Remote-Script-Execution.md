@@ -11,3 +11,11 @@ If you want to use it within your code, you can do it like this:
 var HELO = require("https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/helloworld.js");
 HELO.main();
 ```
+
+If it works correctly, the console will output the following results:
+
+```
+[*] Requested URL: https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/helloworld.js
+[*] Received 81 bytes
+[*] Hello world
+```
