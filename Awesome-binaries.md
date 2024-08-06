@@ -46,7 +46,7 @@ The binaries listed here are for special purpose users, and regular users do not
 ## Build environments
 * [WinLibs standalone build of GCC and MinGW-w64 for Window](https://winlibs.com/)
 * [The Go Programming Language](https://go.dev/)
-* Example of the build script:
+* Example of the build script (Windows Batch):
     ```bat
     @echo off
 
