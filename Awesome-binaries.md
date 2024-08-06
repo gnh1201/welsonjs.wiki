@@ -2,8 +2,8 @@
 The binaries listed here are for special purpose users, and regular users do not need them.
 
 ## WelsonJS native components
-* WelsonJS.Toolkit (Toolkit for WelsonJS framework) [x64](https://github.com/gnh1201/welsonjs/raw/master/bin/x64/WelsonJS.Toolkit.dll) [x86](https://github.com/gnh1201/welsonjs/raw/master/bin/x86/WelsonJS.Toolkit.dll)
-* WelsonJS.Service (Service for WelsonJS framework) [x86](https://github.com/gnh1201/welsonjs/raw/master/bin/x86/WelsonJS.Service.exe)
+* WelsonJS.Toolkit (Toolkit for WelsonJS framework) [x64/x86](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/WelsonJS.Toolkit.20240806.zip)
+* WelsonJS.Service (Service for WelsonJS framework) [x86](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/WelsonJS.Service.20240806.zip)
 
 ## Compression
 * [PeaZip](https://peazip.github.io/)
