@@ -39,7 +39,7 @@ var sub_01 = new AsyncFunction(function(args) {
 });
 
 function main(args) {
-    AsyncFunction.bind(exports, args);  // if this is completed, stop with AsyncFunction.Resolved exception
+    AsyncFunction.Initialize(exports, args);  // if this is completed, stop with `AsyncFunction.Resolved` exception
 
     onShoutcut(args);
 }
