@@ -2,7 +2,7 @@
 
 ## AsyncFunction
 
-JScript does not support the `async` keyword. So, WelsonJS uses the `AsyncFunction` class made by itself.
+JScript does not support the `async` and `Generator` keywords. So, WelsonJS uses the `AsyncFunction`, `GeneratorFunction` class made by itself.
 
 ### Examples
 
@@ -51,6 +51,19 @@ function main(args) {
 exports.main = main;
 exports.onShoutcut = onShoutcut;
 exports.sub_01 = sub_01;
+```
+
+## GeneratorFunction
+
+```js
+var a = new GeneratorFunction(function(_yield) {
+    _yield("a");
+    _yield("b");
+    _yield("c");
+});
+console.log(a.next().value);
+console.log(a.next().value);
+console.log(a.next().value);
 ```
 
 ## Contact me
