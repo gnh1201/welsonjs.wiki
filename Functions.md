@@ -54,6 +54,8 @@ exports.sub_01 = sub_01;
 
 ## GeneratorFunction
 
+### Examples
+
 ```js
 var a = new GeneratorFunction(function(_yield) {
     _yield("a");
