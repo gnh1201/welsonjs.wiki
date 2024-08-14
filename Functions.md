@@ -55,7 +55,7 @@ exports.onShoutcut = onShoutcut;
 exports.sub_01 = sub_01;
 
 // You must explicitly specify where to find the function.
-AsyncFunction._filename = "program.js";
+AsyncFunction.__filename__ = "program.js";
 ```
 
 ## GeneratorFunction
