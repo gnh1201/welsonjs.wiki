@@ -5,8 +5,6 @@ This was introduced to enable integration with highly restrictive applications. 
 
 ***This feature does not allow operation in the background.*** It only functions in User Interactive mode, where users can monitor the progress.
 
-Here’s the English translation:
-
 ## How to Use
 
 1. Configure the `settings.ini` file as follows:
