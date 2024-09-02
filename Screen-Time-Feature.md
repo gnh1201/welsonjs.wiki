@@ -24,3 +24,8 @@ Here’s the English translation:
 3. Run the service in User Interactive mode. Execute the `startInteractiveService.bat` file.
 
 4. Through the `onServiceScreenTime()` event, you can receive the name of the matched template (image fragment) and the coordinates where it was matched.
+
+## Any question?
+- abuse@catswords.net
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
