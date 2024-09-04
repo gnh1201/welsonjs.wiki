@@ -11,8 +11,9 @@ This was introduced to enable integration with highly restrictive applications. 
 
     ```ini
     [Service]
-    DISABLE_SCREEN_TIME=false
+    DISABLE_SCREEN_TIME=true
     ; SCREEN_TIME_PARAMS=backward,save,sample_ocr,sample_clipboard
+    SCREEN_TIME_PARAMS=save
     ```
 
     The `save` parameter is used when you need to save screenshots. The save directory is located at `app/assets/img/_captured`.
