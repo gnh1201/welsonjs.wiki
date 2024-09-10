@@ -44,7 +44,7 @@ Once all implementations and configurations are complete, you should see the fol
 WelsonJS can be utilized in conjunction with MITRE ATT&CK. Please follow the steps below:
 
 1. Download [Sysinternals Sysmon (microsoft.com)](https://learn.microsoft.com/ko-kr/sysinternals/downloads/sysmon).
-2. Download and apply [the sysmon configuration](https://github.com/olafhartong/sysmon-modular) (The configuration installation will be performed along with the sysmon installation using the command below.)
+2. Download and apply [the sysmon configuration (github.com/olafhartong/sysmon-modular)](https://github.com/olafhartong/sysmon-modular). The configuration installation will be performed along with the sysmon installation using the command below.
 
     ```
     sysmon.exe -accepteula -i sysmonconfig.xml
