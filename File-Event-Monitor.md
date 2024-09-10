@@ -57,13 +57,13 @@ WelsonJS can be utilized in conjunction with MITRE ATT&CK. Please follow the ste
     DISABLE_FILE_MONITOR=false
     ```
 
-4. Install the WelsonJS service
+4. Install and start the WelsonJS Service
 
    ```
    installService.bat
    ```
 
-   If you want to debug it, start the interactive service.
+   If you want to debug it, start the Interactive Service.
 
    ```
    startInteractiveService.bat
