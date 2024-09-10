@@ -76,6 +76,10 @@ WelsonJS can be utilized in conjunction with [MITRE ATT&CK](https://attack.mitre
     * C:\Windows\SystemTemp
     * C:\User\<USERNAME>\AppData\Local\Temp
 
+#### YARA signature matching
+
+WelsonJS has a [YARA signature matching (github.com/VirusTotal/yara)](https://github.com/VirusTotal/yara) scenario for file events. The code will be released soon.
+
 ## Contact me
 - abuse@catswords.net
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
