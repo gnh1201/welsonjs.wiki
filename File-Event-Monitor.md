@@ -6,7 +6,7 @@ The events that can be handled are as follows:
 
 * File creation
 * Network connection (TCP, UDP)
-* Registry changes
+* Registry modifications
 
 ### Implement an event listener
 
