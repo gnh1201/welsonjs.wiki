@@ -69,7 +69,7 @@ WelsonJS can be utilized in conjunction with MITRE ATT&CK. Please follow the ste
    startInteractiveService.bat
    ```
 
-5. Check the log in the `WelsonJS.Service.Log.txt` file. Typically, the log file can be found in one of the following directories:
+5. Check the log in the `WelsonJS.Service.Log.txt` file. The log file can be found in one of the following directories:
 
     * C:\Windows\SystemTemp
     * C:\User\<USERNAME>\AppData\Local\Temp
