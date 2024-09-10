@@ -43,7 +43,7 @@ Once all implementations and configurations are complete, you should see the fol
 
 #### MITRE ATT&CK (MITRE attack)
 
-WelsonJS can be utilized in conjunction with [MITRE ATT&CK](https://attack.mitre.org/). Please follow the steps below:
+WelsonJS can be utilized in conjunction with [MITRE ATT&CK (attack.mitre.org)](https://attack.mitre.org/). Please follow the steps below:
 
 1. Download [Sysinternals Sysmon (microsoft.com)](https://learn.microsoft.com/ko-kr/sysinternals/downloads/sysmon).
 2. Download and apply [the sysmon configuration (github.com/olafhartong/sysmon-modular)](https://github.com/olafhartong/sysmon-modular). The configuration installation will be performed along with the sysmon installation using the command below.
