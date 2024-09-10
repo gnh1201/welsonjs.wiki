@@ -57,7 +57,7 @@ WelsonJS can be utilized in conjunction with MITRE ATT&CK. Please follow the ste
     DISABLE_FILE_MONITOR=false
     ```
 
-4. Install and start the WelsonJS Service
+4. Install and start the WelsonJS Service (Refer to `services.msc` for instructions on how to start and manage the service.)
 
    ```
    installService.bat
@@ -73,3 +73,8 @@ WelsonJS can be utilized in conjunction with MITRE ATT&CK. Please follow the ste
 
     * C:\Windows\SystemTemp
     * C:\User\<USERNAME>\AppData\Local\Temp
+
+## Contact me
+- abuse@catswords.net
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
