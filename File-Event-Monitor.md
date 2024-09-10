@@ -5,7 +5,7 @@ From WelsonJS version 0.2.7.36, complete support for handling system events (mai
 The events that can be handled are as follows:
 
 * File creation
-* Network connection (TCP, UDP)
+* Network connections (TCP, UDP)
 * Registry modifications
 
 ### Implement an event listener
