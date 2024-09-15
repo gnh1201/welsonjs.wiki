@@ -75,8 +75,8 @@ WelsonJS can be utilized in conjunction with [MITRE ATT&CK (attack.mitre.org)](h
 
 5. Check the log in the `WelsonJS.Service.Log.txt` file. The log file can be found in one of the following directories:
 
-    * C:\Windows\SystemTemp
-    * C:\User\<USERNAME>\AppData\Local\Temp
+    * C:\\Windows\\SystemTemp
+    * C:\\User\\<YOUR USERNAME>\\AppData\\Local\\Temp
 
 #### ClamAV integration
 Starting from WelsonJS version 0.2.7.37, [ClamAV (www.clamav.net)](https://www.clamav.net/) integration will be supported.
