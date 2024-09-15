@@ -25,6 +25,7 @@ Chakracore is not currently integrated with HTML rendering engines and therefore
 I have outlined the security policy in the `SECURITY.MD` file to minimize the misuse cases of this project.
 
 ### Report abuse
-* ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
-* abuse@catswords.net
-* [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
+- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- abuse@catswords.net
+- [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
