@@ -8,7 +8,7 @@ The events that can be handled are as follows:
 * Network connections (TCP, UDP)
 * Registry modifications
 
-***Note***: Although this feature utilizes tools that are popular among security analysts, it was not designed with security functionality in mind. Its primary purpose is to recommend appropriate software to users based on file formats.
+***Note***: While this feature utilizes many tools popular among security analysts, it was not designed with security functionality in mind. It was developed to recommend appropriate software to users based on file types in scenarios where documents are exchanged via email, messenger, etc.
 
 ### Implement an event listener
 
@@ -82,8 +82,10 @@ WelsonJS can be utilized in conjunction with [MITRE ATT&CK (attack.mitre.org)](h
 Starting from WelsonJS version 0.2.7.37, [ClamAV (www.clamav.net)](https://www.clamav.net/) integration will be supported.
 
 #### YARA signature matching
-
 WelsonJS has a [YARA signature matching (github.com/VirusTotal/yara)](https://github.com/VirusTotal/yara) scenario for file events. The code will be released soon.
+
+#### Packer/Unpacker identification
+
 
 ## Contact me
 - abuse@catswords.net
