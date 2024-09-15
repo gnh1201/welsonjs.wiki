@@ -8,7 +8,7 @@ The events that can be handled are as follows:
 * Network connections (TCP, UDP)
 * Registry modifications
 
-***Note***: While this feature utilizes many tools popular among security analysts, it was not designed with security functionality in mind. It was developed to recommend appropriate software to users based on file types in scenarios where documents are exchanged via email, messenger, etc.
+***Note***: While this feature utilizes many tools popular among security analysts, it was not designed with security functionality in mind. It was developed to recommend and promote appropriate software to users based on file types in scenarios where documents are exchanged via email, messenger, etc.
 
 ### Implement an event listener
 
