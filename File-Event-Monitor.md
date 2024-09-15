@@ -85,7 +85,7 @@ Starting from WelsonJS version 0.2.7.37, [ClamAV (www.clamav.net)](https://www.c
 WelsonJS has a [YARA signature matching (github.com/VirusTotal/yara)](https://github.com/VirusTotal/yara) scenario for file events. The code will be released soon.
 
 #### Packer identification
-We plan to integrate a tool that can identify file formats. Software such as [PEiD](https://github.com/wolfram77web/app-peid) is well-known for this purpose. The current leading candidate is [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy).
+We plan to integrate a tool that can identify file formats. Software such as [PEiD (snaker, Qwerton, Jibz & xineohP)](https://github.com/wolfram77web/app-peid) is well-known for this purpose. The current leading candidate is [Detect-It-Easy (github.com/horsicq/Detect-It-Easy)](https://github.com/horsicq/Detect-It-Easy).
 
 ## Contact me
 - abuse@catswords.net
