@@ -41,7 +41,7 @@ This was introduced to enable integration with highly restrictive applications. 
    - If you do not specify this event, all images will continue to be processed.
 
 ## Available options
-- **`backward`**: This option indicates that the search for the image should start from the end of the list or sequence, which may prioritize images appearing later.
+- **`backward`**: This option means that the search for the matching location using the template image will be performed in reverse order. The search will proceed from the bottom-right corner to the top-left corner of the current computer screen.
 
 - **`save`**: This option saves a screenshot of the processed area or the result, typically stored in the specified path, such as `app/assets/img/_captured`.
 
