@@ -19,6 +19,8 @@ If you selected a local app file, a dialog window will open where you can choose
 
 ![WelsonJS.Launcher.exe screenshot 2](https://github.com/user-attachments/assets/22ce46a9-a324-408a-9729-1ccd3bbf50e9)
 
+By following this process, you will be able to run apps built and distributed on the WelsonJS platform.
+
 ### How to make the WelsonJS Application Package?
 Simply compress the project into a ZIP file. You don’t need to worry about the directory structure when compressing it. The system will automatically detect and locate the correct files even if the directory structure is different.
 
