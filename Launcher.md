@@ -16,3 +16,9 @@ The following explains the meaning of each checkbox (option):
 If you selected a local app file, a dialog window will open where you can choose your app file (zip file). Select your app file and click Open.
 
 ![WelsonJS.Launcher.exe screenshot 2](https://github.com/user-attachments/assets/22ce46a9-a324-408a-9729-1ccd3bbf50e9)
+
+### Report abuse
+- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- abuse@catswords.net
+- [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
