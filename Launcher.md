@@ -17,7 +17,7 @@ The following explains the meaning of each checkbox (option):
 #### Step 2. Choose the app file (zip file)
 If you selected a local app file, a dialog window will open where you can choose your app file (zip file). Select your app file and click Open.
 
-![WelsonJS.Launcher.exe screenshot 2](https://github.com/user-attachments/assets/22ce46a9-a324-408a-9729-1ccd3bbf50e9)
+![WelsonJS.Launcher.exe screenshot 2](https://github.com/user-attachments/assets/b1a09dfe-7c9b-43b7-b384-ae3badbfc7a1)
 
 By following this process, you will be able to run apps built and distributed on the WelsonJS platform.
 
