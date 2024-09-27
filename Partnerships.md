@@ -11,7 +11,7 @@ The example code for integration:
 ```js
 var HTTP = require("lib/http");
 
-var response = HTTP.create("CURL")
+var response = HTTP.create()
     .setVariables({
         "api_key": "YOUR_API_KEY",
         "render_js": "false",
@@ -42,7 +42,7 @@ The example code for integration:
 ```js
 var HTTP = require("lib/http");
 
-var response = HTTP.create("CURL")
+var response = HTTP.create()
     .setVariables({
         "api_key": "YOUR_API_KEY"
     })
