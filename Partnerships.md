@@ -57,7 +57,7 @@ var response = HTTP.create("CURL")
 console.log("responseBody:", response.responseBody);
 ```
 
-If you [sign up](https://www.searchapi.io/?via=namhyeon) now, you can receive credits of **100 free calls** per month.
+If you [sign up](https://www.searchapi.io/?via=namhyeon) now, you can receive credits of **100 free calls per month**.
 
 ## Contact us
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
