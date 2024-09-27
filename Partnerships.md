@@ -33,7 +33,7 @@ console.log("responseBody:", response.responseBody);
 If you [sign up](https://scrapeops.io/?fpr=namhyeon75) now, you can receive credits of **1,000 free calls + 0.5GB free per month**. Additionally, a **10% discount coupon** is available `gnh10`.
 
 ### [SearchAPI](https://www.searchapi.io/?via=namhyeon)
-[SearchAPI (searchapi.io)](https://www.searchapi.io/?via=namhyeon) can retrieve data from public search engines like Google, Bing, Baidu, and websites like Amazon.
+[SearchAPI](https://www.searchapi.io/?via=namhyeon) can retrieve data from public search engines like Google, Bing, Baidu, and websites like Amazon.
 
 The example code for integration:
 
