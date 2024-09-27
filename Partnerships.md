@@ -34,8 +34,8 @@ If you [sign up](https://scrapeops.io/?fpr=namhyeon75) now, you can receive cred
 
 Additionally, a **10% discount coupon** is available `gnh10`.
 
-### [SearchAPI](https://www.searchapi.io/?via=namhyeon)
-[SearchAPI](https://www.searchapi.io/?via=namhyeon) can retrieve data from public search engines like Google, Bing, Baidu, and websites like YouTube, Amazon.
+### [SearchApi](https://www.searchapi.io/?via=namhyeon)
+[SearchApi](https://www.searchapi.io/?via=namhyeon) can retrieve data from public search engines like Google, Bing, Baidu, and websites like YouTube, Amazon.
 
 The example code for integration:
 
