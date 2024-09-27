@@ -37,7 +37,7 @@ If you [sign up](https://scrapeops.io/?fpr=namhyeon75) now, you can receive cred
 
 The example code for integration:
 
-```
+```js
 var HTTP = require("lib/http");
 
 var response = HTTP.create("CURL")
