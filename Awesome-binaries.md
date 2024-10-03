@@ -4,7 +4,7 @@ The binaries listed here are for special purpose users, and regular users do not
 ## WelsonJS native components
 * WelsonJS.Toolkit (Toolkit, Service, Launcher)
   - [Artifacts available on AppVeyor (Daily, No code-signed)](https://ci.appveyor.com/project/gnh1201/welsonjs/history)
-  - [Artifacts direct download (Stable, Code-signed)](https://oss.catswords.net/welsonjs-artifacts.zip)
+  - [Artifacts direct download (Stable, Code-signed)](https://ics.catswords.net/artifacts.zip)
 
 ## Compression
 * [PeaZip](https://peazip.github.io/)
