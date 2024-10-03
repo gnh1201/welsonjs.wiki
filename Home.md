@@ -26,6 +26,7 @@ I have outlined the security policy in the `SECURITY.MD` file to minimize the mi
 
 ### Report abuse
 - [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
-- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
 - abuse@catswords.net
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- XMPP [gnh1201@xmpp.catswords.net](https://policy.catswords.social/xmpp.html)
 - [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
