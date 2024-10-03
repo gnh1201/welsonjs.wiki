@@ -59,7 +59,9 @@ console.log("responseBody:", response.responseBody);
 
 If you [sign up](https://www.searchapi.io/?via=namhyeon) now, you can receive credits of **100 free calls per month**.
 
-## Contact us
-- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+### Collaboration with us!
+- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
 - abuse@catswords.net
+- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- XMPP [gnh1201@xmpp.catswords.net](https://policy.catswords.social/xmpp.html)
 - [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
