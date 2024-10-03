@@ -10,6 +10,8 @@ The binaries listed here are for special purpose users, and regular users do not
 * [PeaZip](https://peazip.github.io/)
 * [7-Zip](https://www.7-zip.org/)
 * LZ77 (aka. MsCompress)
+* [WinRAR](https://prf.hn/click/camref:1011l44AEy/creativeref:1100l46768) (Non-free)
+* [WinZIP](https://prf.hn/click/camref:1101lqkQn/creativeref:1101l49892) (Non-free)
 
 ## GTK
 * [GTK+ for Windows Runtime Environment Installer](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer) [2.24.33-2021-01-30]
