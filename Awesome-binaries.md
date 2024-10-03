@@ -16,7 +16,7 @@ The binaries listed here are for special purpose users, and regular users do not
 * [jopbrown/gtk-server](https://github.com/jopbrown/gtk-server) [gtk-server-2.4.5-gtk-2.24.32-win64]
 
 ## libffi
-* Precompiled `libffi` for Windows (Required by GTK Server)
+* [libffi for Windows](https://github.com/winlibs/libffi)
 
 ## Embeddable Python
 * Python Windows embeddable package [3.10.2] 
