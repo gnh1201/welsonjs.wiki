@@ -16,11 +16,11 @@ The binaries listed here are for special purpose users, and regular users do not
 * [jopbrown/gtk-server](https://github.com/jopbrown/gtk-server) [gtk-server-2.4.5-gtk-2.24.32-win64]
 
 ## libffi
-* Precompiled `libffi` for GTK Server [zip](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/gtk-server-libffi-7.zip) [7z](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/gtk-server-libffi-7.7z)
+* Precompiled `libffi` for Windows (Required by GTK Server)
 
 ## Embeddable Python
 * Python Windows embeddable package [3.10.2] 
-    * Preconfigured `Embedded Python` for WelsonJS [zip](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/welsonjs-preconfigured-python-3.10.2-embed.zip) [7z](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/welsonjs-preconfigured-python-3.10.2-embed.7z)
+    * Preconfigured `Embedded Python` for WelsonJS [zip](https://ics.catswords.net/welsonjs-preconfigured-python-3.10.2-embed.zip) [7z](https://ics.catswords.net/welsonjs-preconfigured-python-3.10.2-embed.7z)
     * [64-bit](https://www.python.org/downloads/release/python-3102/)
     * [32-bit](https://www.python.org/downloads/release/python-3102/)
 * Python Modules (32bit or 64bit)
@@ -33,7 +33,7 @@ The binaries listed here are for special purpose users, and regular users do not
 * [CURL for Windows](https://curl.se/windows/) [7.81.0]
 * [basil00/Divert](https://github.com/basil00/Divert) [2.2.0]
 * [vi/websocat](https://github.com/vi/websocat) [v1.9.0]
-* [DDoSolitary/shadowsocks-libev-win](https://github.com/DDoSolitary/shadowsocks-libev-win) [Build 2022-01-18] [zip](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/shadowsocks-libev-win-build-20220118.zip) [7z](https://pub-f926e14287b340cd9eff33731bb25329.r2.dev/shadowsocks-libev-win-build-20220118.7z)
+* [DDoSolitary/shadowsocks-libev-win](https://github.com/DDoSolitary/shadowsocks-libev-win) [Build 2022-01-18] [zip](https://ics.catswords.net/shadowsocks-libev-win-build-20220118.zip) [7z](https://ics.catswords.net/shadowsocks-libev-win-build-20220118.7z)
 * [NMAP for Windows](https://nmap.org/download.html) [7.92]
 * [THC Hydra for Windows](https://github.com/vanhauser-thc/thc-hydra) [v9.1]
 
