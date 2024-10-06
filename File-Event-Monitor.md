@@ -86,7 +86,9 @@ Starting from WelsonJS version 0.2.7.37, [ClamAV (www.clamav.net)](https://www.c
 * ***Packer Identification***: We plan to integrate a tool for identifying file formats. While software like [PEiD](https://github.com/wolfram77web/app-peid) is well-known for this purpose, the current leading candidate is [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy).
 * ***Integration with Intelligence Services***: Details are available in [issue #142](https://github.com/gnh1201/welsonjs/issues/142) on GitHub.
 
-## Contact me
+## Report abuse
+- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
 - abuse@catswords.net
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
+- XMPP [catswords@conference.xmpp.catswords.net](xmpp:catswords@conference.xmpp.catswords.net?join)
 - [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
