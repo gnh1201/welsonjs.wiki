@@ -44,7 +44,7 @@ var response = HTTP.create()
 console.log("responseBody:", response.responseBody);
 ```
 
-This example demonstrates how to set up an HTTP request with a proxy for SERP using an API key and a third-party service.
+This example demonstrates how to set up an HTTP request with a SERP using an API key and a third-party service.
 
 ## Report abuse
 - [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
