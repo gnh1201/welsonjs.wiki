@@ -35,7 +35,7 @@ If you [sign up](https://scrapeops.io/?fpr=namhyeon75) now, you can receive cred
 Additionally, a **10% discount coupon** is available `gnh10`.
 
 ### [SearchApi](https://www.searchapi.io/?via=namhyeon)
-[SearchApi](https://www.searchapi.io/?via=namhyeon) can retrieve data from public search engines like Google, Bing, Baidu, and websites like YouTube, Amazon. See also [SERP](https://github.com/gnh1201/welsonjs/wiki/SERP).
+[SearchApi](https://www.searchapi.io/?via=namhyeon) can retrieve data from public search engines like Google, Bing, Baidu, and websites like YouTube, Amazon.
 
 The example code for integration:
 
@@ -58,6 +58,8 @@ console.log("responseBody:", response.responseBody);
 ```
 
 If you [sign up](https://www.searchapi.io/?via=namhyeon) now, you can receive credits of **100 free calls per month**.
+
+For more detailed information, please refer to the [SERP](https://github.com/gnh1201/welsonjs/wiki/SERP) page.
 
 ### Collaboration with us!
 - [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
