@@ -9,7 +9,7 @@ Recently, I extracted this functionality and observed various attempts to develo
 
 The first entity to request a practical demonstration of this concept was a heavy industrial company in Republic of Korea. They operate their own cloud computing center and manage a variety of Windows versions, ranging from Windows 2000 (server family) to Windows 10 (PC family). We successfully developed a metric collection agent, addressing version differences.
 
-The WelsonJS project began with the experiential knowledge gained during this time. Subsequently, we continuously improved the project by incorporating requirements from virtual private network companies, compliance audit services, information security firms, asset valuation companies, live commerce enterprises, and others.
+The WelsonJS project was initiated based on the scripting-based industrial control experience and knowledge gained during this time. Subsequently, we continuously improved the project by incorporating requirements from virtual private network companies, compliance audit services, information security firms, asset valuation companies, live commerce enterprises, and others.
 
 ### Technical Benefits
 You can leverage full ES5 support and partial ES6 support on JavaScript engines built into Windows. WebAssembly support is in our plans, but it is not fully integrated at the moment. We recommend reviewing [WAMR](https://github.com/bytecodealliance/wasm-micro-runtime) or [Wasmtime](https://wasmtime.dev/) as runtime.
