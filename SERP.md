@@ -53,19 +53,7 @@ Nonetheless, if you have any questions during your use, feel free to ask, and I 
 
 ## Related links
 * https://www.google.com/search?q=seo+serp
-* https://blog.naver.com/hju549/223519367266 (Korean)
-* https://blog.naver.com/dovely1030/223613926329 (Korean)
-* https://blog.naver.com/hl-story/223127886371 (Korean)
-* https://blog.naver.com/jmstory2020/223153606889 (Korean)
-* https://www.ascentkorea.com/seo-basic-what-is-serp/ (Korean)
-* https://seo.tbwakorea.com/blog/what-is-serp/ (Korean)
-* https://www.openads.co.kr/content/contentDetail?contsId=11997 (Korean)
-* https://terg.kr/%ea%b5%ac%ea%b8%80-seo-sem-serp-%ec%b0%a8%ec%9d%b4%ec%a0%90%ec%97%90-%eb%8c%80%ed%95%9c-%ec%83%81%ec%84%b8-%ec%84%a4%eb%aa%85/ (Korean)
-* https://marketology.co.kr/all-category/seo/serp-%EC%A0%9C%EB%AA%A9%EC%9D%98-%ED%82%A4%EC%9B%8C%EB%93%9C-%ED%8F%AC%ED%95%A8-%EC%97%AC%EB%B6%80-%EB%B0%8F-%EC%9C%84%EC%B9%98%EC%9D%98-%EC%98%81%ED%96%A5/ (Korean)
-* https://www.next-t.co.kr/seo/seo-wiki/serp-%EA%B8%B0%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94/ (Korean)
-* https://agphk.co.kr/project/view/?pj_no=24 (Korean)
-* https://www.interad.com/insights/google-gary-illyes-answers-questions-about-google-seo (Korean)
-
+* https://search.naver.com/search.naver?query=seo+serp
 
 ## Report abuse
 - [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
