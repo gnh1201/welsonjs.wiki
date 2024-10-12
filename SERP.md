@@ -46,6 +46,10 @@ console.log("responseBody:", response.responseBody);
 
 This example demonstrates how to set up an HTTP request with a SERP using an API key and a third-party service.
 
+#### 4. Feedback (e.g., ROI, Customer Conversion) API Integration
+
+Although different advertising platforms focus on various advertising methods, they provide APIs that allow you to receive feedback (e.g., ROI, customer conversion) to measure the effectiveness of these ads. This is typically implemented as a REST API. In WelsonJS, this can be implemented using `lib/http.js`.
+
 ### On the Use Cases of SERP
 Based on my personal research into the use of the WelsonJS project as a SERP tool, I found that its usage is overwhelmingly high among e-commerce companies (including live commerce). However, this project was not specifically designed for the e-commerce sector.
 
