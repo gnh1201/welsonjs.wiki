@@ -55,10 +55,3 @@ Nonetheless, if you have any questions during your use, feel free to ask, and I 
 * https://www.google.com/search?q=seo+serp
 * https://search.naver.com/search.naver?query=seo+serp
 * https://serp.catswords.net/search.php?q=seo+serp
-
-## Report abuse
-- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
-- abuse@catswords.net
-- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
-- XMPP [catswords@conference.xmpp.catswords.net](xmpp:catswords@conference.xmpp.catswords.net?join)
-- [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
