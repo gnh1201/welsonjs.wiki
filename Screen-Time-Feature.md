@@ -63,10 +63,3 @@ This was introduced to enable integration with highly restrictive applications. 
   - If the image is in the queue, it skips processing it again, effectively preventing duplicate actions. However, the system continuously checks for new detections to ensure that only the first occurrence is processed.
 
 - **`process_name=notepad.exe`**: This specifies the process or application (in this case, Notepad) in which the image search and operations will be performed.
-
-## Report abuse
-- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
-- abuse@catswords.net
-- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
-- XMPP [catswords@conference.xmpp.catswords.net](xmpp:catswords@conference.xmpp.catswords.net?join)
-- [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
