@@ -1,4 +1,4 @@
-### Report abuse or Collaborate us
+### Report abuse or collaborate with us
 - [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
 - abuse@catswords.net
 - ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
