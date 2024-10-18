@@ -23,10 +23,3 @@ By following this process, you will be able to run apps built and distributed on
 
 ### How to make the WelsonJS Application Package?
 Simply compress your project into a ZIP file. You don’t need to worry about the directory structure when compressing it. The WelsonJS Launcher will automatically detect and find the correct structure, even if the packaged app's directory layout differs.
-
-## Report abuse
-- [GitHub Security Advisories](https://github.com/gnh1201/welsonjs/security)
-- abuse@catswords.net
-- ActivityPub [@catswords_oss@catswords.social](https://catswords.social/@catswords_oss)
-- XMPP [catswords@conference.xmpp.catswords.net](xmpp:catswords@conference.xmpp.catswords.net?join)
-- [Join Catswords on Microsoft Teams](https://teams.live.com/l/community/FEACHncAhq8ldnojAI)
