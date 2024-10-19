@@ -18,7 +18,7 @@ This is a method of performing SERP using third-party services:
 
 - Use [LibreY (github.com)](https://github.com/Ahwxorg/LibreY). - Recommended Server: `serp.catswords.net`
 - Use [Invidious (github.com)](https://invidious.io/) for YouTube
-- [Utilize commercial proxy or SERP services.](https://github.com/gnh1201/welsonjs/wiki/Partnerships)
+- Use [a commercial proxy or SERP service (catswords-oss.rdbl.io)](https://catswords-oss.rdbl.io/5719744820/8278298336)
 
 This is the easiest and safest option among those previously presented.
 
