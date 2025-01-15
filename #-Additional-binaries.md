@@ -3,8 +3,8 @@ The binaries listed here are for special purpose users, and regular users do not
 
 ## WelsonJS native components
 * WelsonJS.Toolkit
+  - [Download from ics.catswords.net (Latest)](https://ics.catswords.net/welsonjs_toolkit.cab)
   - [Download from nuget.org](https://www.nuget.org/packages/WelsonJS.Toolkit)
-  - [Download from ics.catswords.net](https://ics.catswords.net/welsonjs_toolkit.cab)
 
 * All native components for WelsonJS (Toolkit, Service, Launcher)
   - [Download from ci.appveyor.com (Daily, No code-signed)](https://ci.appveyor.com/project/gnh1201/welsonjs/history)
