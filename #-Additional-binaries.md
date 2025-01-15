@@ -50,6 +50,9 @@ The binaries listed here are for special purpose users, and regular users do not
 * [ChakraCore (x64/x86/ARM)](https://github.com/chakra-core/ChakraCore) [v1.11.24]
 * [bytecodealliance/wasm-micro-runtime](https://github.com/bytecodealliance/wasm-micro-runtime) [44d75ce]
 
+## Virtualization
+* [OVFTool](https://developer.broadcom.com/tools/open-virtualization-format-ovf-tool/latest) - Open Virtualization Format (OVF) Tool for Broadcom/VMware virtualization infrastructures
+
 ## Native Build environments
 * [WinLibs standalone build of GCC and MinGW-w64 for Windows](https://winlibs.com/)
 * [The Go Programming Language](https://go.dev/)
