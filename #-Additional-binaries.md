@@ -1,10 +1,14 @@
-# Awesome binaries for WelsonJS
+# Additional binaries for WelsonJS framework
 The binaries listed here are for special purpose users, and regular users do not need them.
 
 ## WelsonJS native components
-* WelsonJS.Toolkit (Toolkit, Service, Launcher)
-  - [Artifacts available on AppVeyor (Daily, No code-signed)](https://ci.appveyor.com/project/gnh1201/welsonjs/history)
-  - [Artifacts direct download (Stable, Code-signed)](https://ics.catswords.net/artifacts.zip)
+* WelsonJS.Toolkit
+  - [Download from nuget.org](https://www.nuget.org/packages/WelsonJS.Toolkit)
+  - [Download from ics.catswords.net](https://ics.catswords.net/welsonjs_toolkit.cab)
+
+* All native components for WelsonJS (Toolkit, Service, Launcher)
+  - [Download from ci.appveyor.com (Daily, No code-signed)](https://ci.appveyor.com/project/gnh1201/welsonjs/history)
+  - [Download from ics.catswords.net (Stable, Code-signed)](https://ics.catswords.net/artifacts.zip)
 
 ## Compression
 * [PeaZip](https://peazip.github.io/)
