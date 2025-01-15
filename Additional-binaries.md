@@ -7,8 +7,8 @@ The binaries listed here are for special purpose users, and regular users do not
   - [Download from nuget.org](https://www.nuget.org/packages/WelsonJS.Toolkit)
 
 * All native components for WelsonJS (Toolkit, Service, Launcher)
+  - [Download from ics.catswords.net (Stable, Code-signed)](https://ics.catswords.net/artifacts.zip)\
   - [Download from ci.appveyor.com (Daily, No code-signed)](https://ci.appveyor.com/project/gnh1201/welsonjs/history)
-  - [Download from ics.catswords.net (Stable, Code-signed)](https://ics.catswords.net/artifacts.zip)
 
 ## Compression
 * [PeaZip](https://peazip.github.io/)
