@@ -1,4 +1,4 @@
-# Additional binaries for WelsonJS apps
+# Additional binaries
 The binaries listed here are for special purpose users, and regular users do not need them.
 
 ## WelsonJS native components
