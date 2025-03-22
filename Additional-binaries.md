@@ -5,6 +5,7 @@ The binaries listed here are for special purpose users, and regular users do not
 * WelsonJS.Toolkit: [#1 (ics.catswords.net)](https://ics.catswords.net/welsonjs_toolkit.cab), [#2 (www.nuget.org)](https://www.nuget.org/packages/WelsonJS.Toolkit)
 * WelsonJS.Launcher: [#1 (ics.catswords.net)](https://ics.catswords.net/welsonjs_launcher_latest.zip)
 * All native components (including the Service): [#1 (ics.catswords.net)](https://ics.catswords.net/artifacts.zip), [#2 (ci.appveyor.com)](https://ci.appveyor.com/project/gnh1201/welsonjs/history)
+* Setup (Installer) file: [#1 (ics.catswords.net)](https://ics.catswords.net/welsonjs_setup_latest.exe)
 
 ## Compression
 * [PeaZip](https://peazip.github.io/)
