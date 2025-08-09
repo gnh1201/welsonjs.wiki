@@ -2,7 +2,7 @@
 
 JScript has a class called Enumerator. This shows a small difference from the standard JavaScript.
 
-Starting from WelsonJS version **0.2.7.54**, the `Array.from(<enumerator>)` method is supported for `Enumerator` objects.
+Starting from WelsonJS version **0.2.7.55**, the `Array.from(<enumerator>)` method is supported for `Enumerator` objects.
 
 ### References
   * https://stackoverflow.com/questions/23513680/why-does-swbemservices-execquery-return-more-properties-than-requested
