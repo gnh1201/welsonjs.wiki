@@ -2,7 +2,7 @@
 The binaries listed here are for special purpose users, and regular users do not need them.
 
 ## WelsonJS native components
-* Setup (Installer) file: Go to [Release](https://github.com/gnh1201/welsonjs/releases/tag/0.2.7.57) page
+* Setup (Installer) file: Install WelsonJS Core and additional binaries. Go to [Release](https://github.com/gnh1201/welsonjs/releases/tag/0.2.7.57) page.
 
 ## Compression
 * [PeaZip](https://peazip.github.io/)
