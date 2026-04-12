@@ -1,10 +1,10 @@
 # MCP Server
 
-The MCP server feature is currently available **experimentally** only in the `dev` branch. It can be executed using the built-in JavaScript engine without installing any additional components.
+The MCP server feature is currently available **experimentally**. It can be executed using the built-in JavaScript engine without installing any additional components.
 
 ## Setup
 
-1. **Download the `dev` branch**
+1. **Download the `dev`  or `master` branch**
 
 2. **Configure your MCP client (e.g., Claude)**
 
